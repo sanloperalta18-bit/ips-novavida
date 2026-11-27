@@ -1,0 +1,14 @@
+IPS NovaVida - proyecto académico ficticio
+
+Para abrir:
+1. Extrae la carpeta IPS_NovaVida.
+2. Abre index.html con doble clic para verlo en Google Chrome.
+3. Para editar, abre la carpeta en Visual Studio Code.
+
+Archivos:
+- index.html: estructura de la página.
+- estilos.css: diseño y estilos.
+- script.js: mensaje de confirmación del formulario de demostración.
+
+El formulario no envía datos a un centro médico real.
+Para publicar la página en internet, sube estos tres archivos a un servicio de alojamiento estático como GitHub Pages.

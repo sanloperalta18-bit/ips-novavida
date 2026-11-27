@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IPS NovaVida - Salud Integral</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="#inicio"><span>✚</span> IPS NovaVida</a>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#especialidades">Especialidades</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-content">
+        <p class="eyebrow">SALUD INTEGRAL • ATENCIÓN HUMANIZADA</p>
+        <h1>Tu salud es nuestra prioridad</h1>
+        <p>En IPS NovaVida cuidamos de ti y de tu familia con atención médica integral, calidad y compromiso.</p>
+        <a class="button" href="#contacto">Solicitar una cita</a>
+      </div>
+      <div class="hero-symbol" aria-hidden="true">✚</div>
+    </section>
+
+    <section class="section" id="nosotros">
+      <p class="eyebrow">CONÓCENOS</p>
+      <h2>¿Quiénes somos?</h2>
+      <p class="intro">Somos IPS NovaVida, una institución ficticia creada para este proyecto académico. Nuestro propósito es representar una entidad comprometida con una atención humanizada, segura y de calidad, enfocada en el bienestar de las personas y sus familias.</p>
+    </section>
+
+    <section class="section services" id="servicios">
+      <p class="eyebrow">LO QUE HACEMOS</p>
+      <h2>Nuestros servicios</h2>
+      <div class="cards">
+        <article class="card"><span class="emoji">🩺</span><h3>Medicina general</h3><p>Atención médica y valoración general de pacientes.</p></article>
+        <article class="card"><span class="emoji">🦷</span><h3>Odontología</h3><p>Cuidado y prevención de la salud oral.</p></article>
+        <article class="card"><span class="emoji">🧪</span><h3>Laboratorio clínico</h3><p>Exámenes y pruebas de laboratorio.</p></article>
+        <article class="card"><span class="emoji">❤️</span><h3>Enfermería</h3><p>Cuidados y acompañamiento a pacientes.</p></article>
+      </div>
+    </section>
+
+    <section class="section specialties" id="especialidades">
+      <p class="eyebrow">CUIDADO PARA TODOS</p>
+      <h2>Especialidades médicas</h2>
+      <p class="intro">Servicios representados en este proyecto académico:</p>
+      <ul>
+        <li>Medicina interna</li><li>Pediatría</li><li>Ginecología</li><li>Psicología</li><li>Nutrición</li>
+      </ul>
+    </section>
+
+    <section class="section contact" id="contacto">
+      <p class="eyebrow">ESTAMOS PARA AYUDARTE</p>
+      <h2>Solicita información</h2>
+      <p class="intro">Completa el formulario de demostración. No envía datos a un centro médico real.</p>
+      <form id="appointment-form">
+        <label>Nombre completo<input type="text" name="nombre" placeholder="Escribe tu nombre" required></label>
+        <label>Correo electrónico<input type="email" name="correo" placeholder="nombre@correo.com" required></label>
+        <label>Número de teléfono<input type="tel" name="telefono" placeholder="Tu teléfono" required></label>
+        <label>Servicio de interés
+          <select name="servicio" required>
+            <option value="">Selecciona un servicio</option>
+            <option>Medicina general</option><option>Odontología</option><option>Laboratorio clínico</option><option>Enfermería</option>
+          </select>
+        </label>
+        <label>Mensaje<textarea name="mensaje" rows="4" placeholder="Cuéntanos cómo podemos ayudarte"></textarea></label>
+        <button type="submit">Enviar solicitud</button>
+        <p class="form-note" id="form-message" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-logo">✚ IPS NovaVida</div>
+    <p>Comprometidos con tu bienestar y el de tu familia.</p>
+    <p>Proyecto académico ficticio · No presta servicios médicos reales.</p>
+    <p>© 2026 IPS NovaVida</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
